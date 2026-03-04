@@ -1,0 +1,17 @@
+{
+  "name": "Bombero Ayora Digital",
+  "short_name": "Bombero Ayora",
+  "description": "Sistema digital para el Cuerpo de Bomberos de Ayora",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#dc2626",
+  "icons": [
+    {
+      "src": "placeholder.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
+
